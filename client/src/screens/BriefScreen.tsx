@@ -125,7 +125,7 @@ export default function BriefScreen({ brief, setBrief, onLaunch, engine }: { bri
             <Layers size={15} className="text-violet-300" /> 5 workstreams
           </span>
           <span className="flex items-center gap-2">
-            <ShieldCheck size={15} className="text-rose-300" /> 14 automated checks
+            <ShieldCheck size={15} className="text-rose-300" /> 13 automated checks
           </span>
           <span className="flex items-center gap-2">
             <Zap size={15} className="text-cyan-300" /> Up to 3 review rounds
